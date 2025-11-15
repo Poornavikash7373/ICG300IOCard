@@ -1,0 +1,1 @@
+ -c -mcpu=$(MP_PROCESSOR_OPTION)      -mno-eds-warn  -g -omf=elf -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -fno-short-double -mlarge-code -O0 -msmart-io=1 -Wall -msfr-warn=off   D:\GSV\Project Firmwares\ICG300_IO_CARD.X\ICG_IO_CARD.X (2)\ICG_IO_CARD.X\Utilities-Driver\Calculate_16Bit_CRC.c
